@@ -1,0 +1,12 @@
+{
+  "name": "pins",
+  "version": "0.2.0",
+  "description": "Keeps your open items beside the chat or in Emacs, one list per project",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Gary Oberbrunner"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/garyo/claude-code-pins",
+  "repository": "https://github.com/garyo/claude-code-pins"
+}

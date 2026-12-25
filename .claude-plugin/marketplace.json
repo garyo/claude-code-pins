@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-pins",
+  "owner": {
+    "name": "Gary Oberbrunner"
+  },
+  "plugins": [
+    {
+      "name": "pins",
+      "source": "./",
+      "description": "Keeps your open items beside the chat or in Emacs, one list per project"
+    }
+  ]
+}
