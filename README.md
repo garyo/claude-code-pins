@@ -1,8 +1,8 @@
-# pins
+# Claude Code Pins
 
 A mod for [Claude Code](https://claude.com/claude-code) that keeps your open items in view.
 
-Claude often ends a turn with a list of things to review, decide or do next, and the list scrolls away as you work through it. Pin it, and it stays beside the chat. There is one list per project (repository), shared by all of its sessions and kept between them.
+Claude often ends a turn with a list of things to review, decide or do next, and I've always been frustrated that that list scrolls away as you work through it; sometimes I even ask Claude to remind me of the whole list, wasting tokens. This mod lets you "pin" that list, so it stays open beside the chat. There's one list per project (repository), shared by all of its sessions and kept between them. There's a full-screen TUI version and an Emacs version.
 
 ![Asking Claude to pin its list in a terminal, then checking items off](media/terminal.gif)
 
@@ -30,9 +30,9 @@ claude plugin install pins --marketplace garyo/claude-code-pins
 - **Show or hide:** `/pins` or `ctrl+x l`.
 - **Bring it up to date:** say "refresh my pins", and Claude checks each item against its source.
 
-Claude also checks items off by itself when the conversation shows they are done, and hears about your changes with your next message.
+Claude also checks items off by itself when the conversation shows they're done, and hears about your changes with your next message.
 
-The pane docks beside the transcript in fullscreen mode from 110 columns, and sits above the prompt otherwise.
+The pane docks beside the transcript in fullscreen mode when the terminal's 110 columns or wider, and sits above the prompt otherwise.
 
 ## Emacs
 
