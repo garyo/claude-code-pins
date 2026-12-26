@@ -4,6 +4,10 @@ A mod for [Claude Code](https://claude.com/claude-code) that keeps your open ite
 
 Claude often ends a turn with a list of things to review, decide or do next, and the list scrolls away as you work through it. Pin it, and it stays beside the chat. There is one list per project (repository), shared by all of its sessions and kept between them.
 
+![Asking Claude to pin its list in a terminal, then checking items off](media/terminal.gif)
+
+(In both recordings, waits are sped up and an orange mark stands in for the mouse pointer.)
+
 ## Install
 
 At the prompt of a terminal session:
@@ -33,6 +37,8 @@ The pane docks beside the transcript in fullscreen mode from 110 columns, and si
 ## Emacs
 
 For sessions run inside Emacs with [claude-code.el](https://github.com/stevemolitor/claude-code.el), `emacs/claude-code-pins.el` shows the lists of all your projects in a frame of their own instead. It needs Emacs 30.1 or later and a running Emacs server.
+
+![The same in Emacs, with the pins in a frame beside Claude's](media/emacs.gif)
 
 ```elisp
 (use-package claude-code-pins
